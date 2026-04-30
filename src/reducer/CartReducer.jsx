@@ -1,5 +1,6 @@
 export const cartReducer = (state, action) => {
   switch (action.type) {
+    case "ADD_TO_CART":
     case "ADD": {
       const existingItem = state.find((item) => item.id === action.payload.id);
 
@@ -13,6 +14,9 @@ export const cartReducer = (state, action) => {
 
       return [...state, { ...action.payload, quantity: 1 }];
     }
+
+    case "SET":
+      return action.payload || [];
 
     case "REMOVE":
       return state.filter((item) => item.id !== action.payload);

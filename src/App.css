@@ -7,3 +7,52 @@
 .main-content {
   flex: 1;
 }
+
+.dark {
+  background-color: #121212;
+  color: white;
+}
+
+.dark .navbar {
+  background-color: #1e1e1e;
+}
+
+.dark .food-card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark .food-btn {
+  background: linear-gradient(90deg, #ff5252, #ff1744);
+}
+
+.dark .checkout-btn,
+.dark .place-order-btn,
+.dark .order-now-btn {
+  background: linear-gradient(90deg, #ff5252, #ff1744);
+}
+
+.dark .cart-summary,
+.dark .checkout-form,
+.dark .order-card,
+.dark .no-orders {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark .summary-item,
+.dark .order-item {
+  border-bottom-color: #333;
+}
+
+.dark .form-group input,
+.dark .form-group textarea {
+  background-color: #2a2a2a;
+  border-color: #444;
+  color: white;
+}
+
+.dark .form-group input::placeholder,
+.dark .form-group textarea::placeholder {
+  color: #bbb;
+}

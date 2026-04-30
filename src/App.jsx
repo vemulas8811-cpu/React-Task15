@@ -6,6 +6,7 @@ import AppRoutes from "./routes/AppRoutes.jsx";
 
 import AuthProvider from "./context/AuthContext.jsx";
 import CartProvider from "./context/CartContext.jsx";
+import DarkModeProvider from "./context/DarkModeContext.jsx";
 
 import "./App.css";
 
@@ -14,15 +15,17 @@ const App = () => {
     <BrowserRouter>
       <AuthProvider>
         <CartProvider>
-          <div className="app-container">
-            <Navbar />
+          <DarkModeProvider>
+            <div className="app-container">
+              <Navbar />
 
-            <main className="main-content">
-              <AppRoutes />
-            </main>
+              <main className="main-content">
+                <AppRoutes />
+              </main>
 
-            <Footer />
-          </div>
+              <Footer />
+            </div>
+          </DarkModeProvider>
         </CartProvider>
       </AuthProvider>
     </BrowserRouter>

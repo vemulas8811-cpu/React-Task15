@@ -1,4 +1,4 @@
-import  { useState } from "react";
+import { useState } from "react";
 import useAuth from "../hooks/useAuth";
 import "../styles/Profile.css";
 
@@ -19,7 +19,6 @@ const Profile = () => {
       <h1>Profile</h1>
 
       {user ? (
-        // Logged In View
         <div className="profile-box">
           <h2>Welcome, {user.name} 👋</h2>
           <button onClick={logout} className="logout-btn">
@@ -27,7 +26,6 @@ const Profile = () => {
           </button>
         </div>
       ) : (
-        // Login View
         <div className="login-box">
           <input
             type="text"
