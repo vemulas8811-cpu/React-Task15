@@ -1,5 +1,5 @@
 import { createContext, useReducer, useEffect } from "react";
-import { cartReducer } from "../reducer/cartReducer";
+import { cartReducer } from "../reducer/cartReducer.jsx";
 
 export const CartContext = createContext();
 

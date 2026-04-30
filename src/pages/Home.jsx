@@ -1,5 +1,5 @@
 import { useState } from "react";
-import FoodCard from "../components/FoodCard";
+import FoodCard from "../components/FoodCard.jsx";
 import "../styles/Home.css";
 
 import margheritaPizza from "../assets/images/margherita-pizza.png";

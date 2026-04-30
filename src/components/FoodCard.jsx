@@ -1,5 +1,5 @@
-import  { useCallback } from "react";
-import useCart from "../hooks/useCart";
+import { useCallback } from "react";
+import useCart from "../hooks/useCart.jsx";
 import "../styles/FoodCard.css";
 
 const FoodCard = ({ item }) => {
@@ -14,11 +14,7 @@ const FoodCard = ({ item }) => {
 
   return (
     <div className="food-card">
-      <img
-        src={item.image}
-        alt={item.name}
-        className="food-image"
-      />
+      <img src={item.image} alt={item.name} className="food-image" />
 
       <h3 className="food-title">{item.name}</h3>
 

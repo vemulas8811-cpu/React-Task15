@@ -1,4 +1,4 @@
-import FoodCard from "../components/FoodCard";
+import FoodCard from "../components/FoodCard.jsx";
 import "../styles/Menu.css";
 
 import pizza from "../assets/images/margherita-pizza.png";

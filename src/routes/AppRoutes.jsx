@@ -1,11 +1,11 @@
 import { Routes, Route } from "react-router-dom";
 
-import Home from "../pages/Home";
-import About from "../pages/About";
-import Menu from "../pages/Menu";
-import Contact from "../pages/Contact";
-import Cart from "../pages/Cart";
-import Profile from "../pages/Profile";
+import Home from "../pages/Home.jsx";
+import About from "../pages/About.jsx";
+import Menu from "../pages/Menu.jsx";
+import Contact from "../pages/Contact.jsx";
+import Cart from "../pages/Cart.jsx";
+import Profile from "../pages/Profile.jsx";
 
 const AppRoutes = () => {
   return (

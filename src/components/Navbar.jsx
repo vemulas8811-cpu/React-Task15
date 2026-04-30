@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import useCart from "../hooks/useCart";
-import useAuth from "../hooks/useAuth";
+import useCart from "../hooks/useCart.jsx";
+import useAuth from "../hooks/useAuth.jsx";
 import "../styles/Navbar.css";
 
 const Navbar = () => {

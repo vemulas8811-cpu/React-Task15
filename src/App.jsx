@@ -1,11 +1,11 @@
 import { BrowserRouter } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
-import AppRoutes from "./routes/AppRoutes";
+import Navbar from "./components/Navbar.jsx";
+import Footer from "./components/Footer.jsx";
+import AppRoutes from "./routes/AppRoutes.jsx";
 
-import AuthProvider from "./context/AuthContext";
-import CartProvider from "./context/CartContext";
+import AuthProvider from "./context/AuthContext.jsx";
+import CartProvider from "./context/CartContext.jsx";
 
 import "./App.css";
 
