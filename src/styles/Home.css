@@ -1,0 +1,15 @@
+.home-container {
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  margin-top: 30px;
+}
+
+.home-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}

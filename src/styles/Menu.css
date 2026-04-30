@@ -1,0 +1,16 @@
+.menu-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.menu-title {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}

@@ -1,0 +1,7 @@
+.cart-item-box {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px auto;
+  width: 280px;
+}
